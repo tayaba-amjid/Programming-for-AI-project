@@ -14,7 +14,6 @@ genuinely independent test of the model.
 | File | Description |
 |---|---|
 | `minna_gwpz_borehole_validation.csv` | The dataset: 103 rows, 16 columns, UTF-8, comma-separated |
-| `reproduce_validation.py` | Python script reproducing every validation statistic in the paper from the CSV |
 | `README.md` | This file |
 
 ## Study area
